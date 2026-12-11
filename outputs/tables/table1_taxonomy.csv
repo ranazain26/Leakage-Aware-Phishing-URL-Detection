@@ -1,0 +1,15 @@
+Group,Feature
+URL-based,url_length
+URL-based,url_entropy
+URL-based,slash_count
+URL-based,query_length
+Domain-based,domain_length
+Domain-based,domain_entropy
+Domain-based,sub_domain
+Structural,digit_count
+Structural,special_char_count
+Structural,hyphen_count
+Security indicator,https_flag
+Security indicator,ip_flag
+Security indicator,at_flag
+Security indicator,keyword_flag

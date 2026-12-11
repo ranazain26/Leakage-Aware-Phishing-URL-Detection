@@ -1,0 +1,12 @@
+Artifact,Status,Verify median (ms)
+dataset_snapshot_hmac.csv.gz,VALID,41.43
+lr_Domain.pkl,VALID,0.02
+lr_Random.pkl,VALID,0.02
+mlp_Domain.keras,VALID,0.59
+mlp_Random.keras,VALID,0.65
+preproc_Domain.pkl,VALID,0.17
+preproc_Random.pkl,VALID,0.18
+rf_Domain.pkl,VALID,267.68
+rf_Random.pkl,VALID,311.11
+xgb_Domain.pkl,VALID,15.74
+xgb_Random.pkl,VALID,15.14

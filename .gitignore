@@ -1,0 +1,8 @@
+outputs/artifacts/*.pkl
+outputs/artifacts/*.keras
+outputs/artifacts/*.csv.gz
+outputs/tamper_test/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+!outputs/artifacts/manifest.hmac.json

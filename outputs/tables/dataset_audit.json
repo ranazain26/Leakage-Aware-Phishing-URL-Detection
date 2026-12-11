@@ -1,0 +1,10 @@
+{
+  "rows": 242056,
+  "columns": 18,
+  "dup_rows": 0,
+  "missing_tld": 236,
+  "missing_domain": 4,
+  "distinct_domains": 131141,
+  "repeated_domains": 24084,
+  "repeated_domain_url_share": 0.5577
+}

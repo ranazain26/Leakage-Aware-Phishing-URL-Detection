@@ -1,0 +1,13 @@
+Model,Variant,F1,Recall,ROC_AUC,dF1 (pp),dRecall (pp)
+Logistic Regression,Full,0.8852,0.8739,0.9441,0.0,0.0
+Logistic Regression,No https_flag,0.8417,0.8309,0.9027,-4.356,-4.2984
+Logistic Regression,No tld,0.8809,0.8686,0.9397,-0.4364,-0.5262
+Random Forest,Full,0.9521,0.9464,0.9874,0.0,0.0
+Random Forest,No https_flag,0.9198,0.9043,0.9715,-3.2297,-4.2093
+Random Forest,No tld,0.9429,0.9333,0.9831,-0.9224,-1.3069
+XGBoost,Full,0.9574,0.9506,0.99,0.0,0.0
+XGBoost,No https_flag,0.9281,0.9108,0.9767,-2.928,-3.9844
+XGBoost,No tld,0.9458,0.9383,0.9848,-1.1643,-1.2263
+Deep NN (MLP),Full,0.9409,0.9318,0.9828,0.0,0.0
+Deep NN (MLP),No https_flag,0.9029,0.8795,0.964,-3.7938,-5.2361
+Deep NN (MLP),No tld,0.9372,0.9277,0.981,-0.3691,-0.4073

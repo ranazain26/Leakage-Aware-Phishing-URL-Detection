@@ -1,0 +1,50 @@
+{
+  "algorithm": "HMAC-SHA256",
+  "files": {
+    "dataset_snapshot_hmac.csv.gz": {
+      "hmac": "96f790cf10c866bcfe3d78fa51df7d99ead9d8e44ffd542adb72890f3c0be03d",
+      "bytes": 14722578
+    },
+    "lr_Domain.pkl": {
+      "hmac": "75668ca228dd08aca903e44c0eb75383468002bc6a7ae935b936530c04058732",
+      "bytes": 708
+    },
+    "lr_Random.pkl": {
+      "hmac": "eb59f6db6d754a8652ee9d7a85cd1d90762f69991eeb0718a4bfb4fa2d9d90af",
+      "bytes": 703
+    },
+    "mlp_Domain.keras": {
+      "hmac": "b4a35c9a9aee8da0cb97dce764d243c5eead8bd2f309a26502e8d95e257a8f29",
+      "bytes": 186367
+    },
+    "mlp_Random.keras": {
+      "hmac": "036b9be17df864a4a1d26368fe88958208e2d746bf1a4f410b96110459ce8484",
+      "bytes": 186367
+    },
+    "preproc_Domain.pkl": {
+      "hmac": "c99cbbea541ea30c7a4befc146627031c64610ca0671c34641817fb87e57f21f",
+      "bytes": 48160
+    },
+    "preproc_Random.pkl": {
+      "hmac": "116a366f609208c838fa46d22c41c57a751561607b9ac5c87190851e7d0c9cd2",
+      "bytes": 48960
+    },
+    "rf_Domain.pkl": {
+      "hmac": "891f0ca032a25051effa305621a6ea5c862afa0f81e692819f803c3bf73f4db2",
+      "bytes": 53887802
+    },
+    "rf_Random.pkl": {
+      "hmac": "cc28b55202314fbc1cd0ad35acdedc49a946f8a8ac4c12a7d6162108ef55bcbf",
+      "bytes": 53902589
+    },
+    "xgb_Domain.pkl": {
+      "hmac": "ef4d9e4e1323c22e133f46bcbbbb9d119beb6cb8f41a72443f316cba35d0ac40",
+      "bytes": 2567495
+    },
+    "xgb_Random.pkl": {
+      "hmac": "2c3a04488c9e56cc3927c44c2002c4f4b9e6b3f767a4027a9144fd348016797c",
+      "bytes": 2592060
+    }
+  },
+  "manifest_hmac": "29ba579da1203106a1d868a5f3e73a23006a4ee47f051b594d75402a1fbfc994"
+}

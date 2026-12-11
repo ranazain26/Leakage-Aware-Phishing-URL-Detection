@@ -1,0 +1,18 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Variant & F1 & Recall & ROC\_AUC & dF1 (pp) & dRecall (pp) \\
+\midrule
+Logistic Regression & Full & 0.885200 & 0.873900 & 0.944100 & 0.000000 & 0.000000 \\
+Logistic Regression & No https\_flag & 0.841700 & 0.830900 & 0.902700 & -4.356000 & -4.298400 \\
+Logistic Regression & No tld & 0.880900 & 0.868600 & 0.939700 & -0.436400 & -0.526200 \\
+Random Forest & Full & 0.952100 & 0.946400 & 0.987400 & 0.000000 & 0.000000 \\
+Random Forest & No https\_flag & 0.919800 & 0.904300 & 0.971500 & -3.229700 & -4.209300 \\
+Random Forest & No tld & 0.942900 & 0.933300 & 0.983100 & -0.922400 & -1.306900 \\
+XGBoost & Full & 0.957400 & 0.950600 & 0.990000 & 0.000000 & 0.000000 \\
+XGBoost & No https\_flag & 0.928100 & 0.910800 & 0.976700 & -2.928000 & -3.984400 \\
+XGBoost & No tld & 0.945800 & 0.938300 & 0.984800 & -1.164300 & -1.226300 \\
+Deep NN (MLP) & Full & 0.940900 & 0.931800 & 0.982800 & 0.000000 & 0.000000 \\
+Deep NN (MLP) & No https\_flag & 0.902900 & 0.879500 & 0.964000 & -3.793800 & -5.236100 \\
+Deep NN (MLP) & No tld & 0.937200 & 0.927700 & 0.981000 & -0.369100 & -0.407300 \\
+\bottomrule
+\end{tabular}

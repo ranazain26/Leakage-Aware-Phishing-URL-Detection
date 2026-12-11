@@ -1,0 +1,9 @@
+Item,Result,Note
+Domain pseudonymization (HMAC-SHA256),"145,993 domains/s","242,052 domains processed"
+Artifact signing (all files),364.7 ms total,"11 files, 122.2 MB"
+"Verification, smallest artifact",0.02 ms,lr_Domain.pkl
+"Verification, XGBoost model",15.74 ms,xgb_Domain.pkl
+"Verification, largest artifact",311.11 ms,rf_Random.pkl
+Clean artifacts verified,11/11 VALID,before inference
+1-byte flip in tampered_xgb.pkl,DETECTED - blocked,detected in 8.98 ms
+Modified manifest entry,DETECTED - blocked,manifest signature check
